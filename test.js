@@ -2,6 +2,12 @@ var parser = require('./address');
 var assert = require('assert');
 
 var address = {
+  "123 Main St, O\u2019Fallon, MO 63366": {
+    number: '123', street: 'Main', type: 'St', city: "O\u2019Fallon", state: 'MO', zip: '63366'
+  },
+  "123 Main St, Martha's Vineyard, MA 02539": {
+    number: '123', street: 'Main', type: 'St', city: "Martha's Vineyard", state: 'MA', zip: '02539'
+  },
   '1005 Gravenstein Hwy 95472': {
     number: '1005',
     street: 'Gravenstein',
